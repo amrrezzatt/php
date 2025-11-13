@@ -1,0 +1,68 @@
+[
+    {
+        "gender": "Male",
+        "first_name": "amr",
+        "last_name": "ezzat",
+        "address": "maadi",
+        "skills": [
+            "PHP"
+        ],
+        "department": "OpenSource",
+        "email": "amrezzat2@gmail.com",
+        "password": "Co123"
+    },
+    {
+        "gender": "Male",
+        "first_name": "amr",
+        "last_name": "ezzat",
+        "address": "maadi",
+        "skills": [
+            "PHP"
+        ],
+        "department": "OpenSource",
+        "email": "amrezzat5@gmail.com",
+        "password": "Co123"
+    },
+    {
+        "gender": "Male",
+        "first_name": "azzat",
+        "last_name": "ezzar",
+        "address": "cairo",
+        "country": "Egypt",
+        "skills": [
+            "JavaScript"
+        ],
+        "department": "OpenSource",
+        "email": "amrezzat@gmail.com",
+        "password": "A@ezzat",
+        "profile": "uploads\/1762653849_Screenshot from 2025-09-21 13-49-59.png"
+    },
+    {
+        "gender": "Male",
+        "first_name": "mahmoud",
+        "last_name": "ezzar",
+        "address": "cairo",
+        "country": "Egypt",
+        "skills": [
+            "JavaScript"
+        ],
+        "department": "OpenSource",
+        "email": "ezzat@gmail.com",
+        "password": "A@ezzat",
+        "profile": "uploads\/1762653975_Screenshot from 2025-07-26 21-22-11.png"
+    },
+    {
+        "gender": "Male",
+        "first_name": "ammr",
+        "last_name": "ezat",
+        "address": "c",
+        "country": "USA",
+        "skills": [
+            "PHP"
+        ],
+        "department": "OpenSource",
+        "email": "ezat@gmail.com",
+        "password": "$2y$10$G\/Y5SK9P66WEBZRlGbs6I..VSIMi2UKi2ghVHHqyxI7HYoAKJVHfG",
+        "profile": "uploads\/1762654157_Screenshot from 2025-07-20 19-30-35.png"
+    }
+]
